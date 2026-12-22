@@ -2,6 +2,17 @@
 
 **M5Stack Tab5** の内蔵マイクと 5インチ高解像度タッチディスプレイ（1280×720）を活用した、ギター・ベース・ウクレレ（通常 High-G / Low-G）対応のクロマチック＆楽器別チューナーです。
 
+## スクリーンショット（M5Stack Tab5 実機画面キャプチャ）
+
+### ギター標準チューニング（In-Tune）
+![Guitar Standard Mode - In Tune](docs/images/guitar_in_tune.png)
+
+### ウクレレ Low-G モード（Flat）
+![Ukulele Low-G Mode - Flat](docs/images/ukulele_low_g.png)
+
+### クロマチックモード（Sharp）
+![Chromatic Mode - Sharp](docs/images/chromatic_sharp.png)
+
 ## 主な特徴
 
 - **対応楽器・モード**
