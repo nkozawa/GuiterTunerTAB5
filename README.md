@@ -57,7 +57,7 @@ A chromatic and instrument-specific tuner for **M5Stack Tab5**, built around its
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/<your-username>/GuiterTunerTAB5.git
+   git clone https://github.com/nkozawa/GuiterTunerTAB5.git
    cd GuiterTunerTAB5
    ```
 2. Connect your M5Stack Tab5 via USB-C, then build and upload:
@@ -144,7 +144,7 @@ GuiterTunerTAB5/
 
 1. リポジトリをクローンします。
    ```bash
-   git clone https://github.com/<your-username>/GuiterTunerTAB5.git
+   git clone https://github.com/nkozawa/GuiterTunerTAB5.git
    cd GuiterTunerTAB5
    ```
 2. M5Stack Tab5 を USB-C で PC に接続し、ビルド＆書き込みを実行します。
